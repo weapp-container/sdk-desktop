@@ -6,13 +6,13 @@
 <a id="public-distribution-candidate-preview7"></a>
 ## 公开发行候选：preview.7
 
-核心 prerelease `runtime-v0.1.0-preview.7.1` 已包含可匿名下载的 macOS、Linux 和 Windows Desktop SDK tarball。其 SHA-256 分别为 `51523e43c6d7298fbd6798e7de5a55b51428e0eaaa1818f70586b3d49ec16f65`、`7bfcc4dbbf75334a6981f3a28c51a39607729423b443f9787db7ab46f75cc1cc` 和 `81a185890d93f1806f2d15c4fcb51bade2ddd96640ce90827e9adde19306126f`。独立 Desktop GitHub release 与 CocoaPods Trunk `.7.1` 入口仍未发布。当前仍是预览版，没有稳定版。状态见[SDK 发行状态](https://github.com/weapp-container/weapp-container/blob/main/docs/public-sdk-release.md)。
+核心 prerelease `runtime-v0.1.0-preview.7.2` 已包含可匿名下载的 macOS、Linux 和 Windows Desktop SDK tarball。其 SHA-256 分别为 `51523e43c6d7298fbd6798e7de5a55b51428e0eaaa1818f70586b3d49ec16f65`、`7bfcc4dbbf75334a6981f3a28c51a39607729423b443f9787db7ab46f75cc1cc` 和 `81a185890d93f1806f2d15c4fcb51bade2ddd96640ce90827e9adde19306126f`。独立 Desktop GitHub release 与 CocoaPods Trunk `.7.2` 入口仍未发布。当前仍是预览版，没有稳定版。状态见[SDK 发行状态](https://github.com/weapp-container/weapp-container/blob/main/docs/public-sdk-release.md)。
 
-版本 `0.1.0-preview.7.1`；CMake 3.21+、C++17。核心 prerelease 提供可匿名下载的 SDK 归档：
+版本 `0.1.0-preview.7.2`；CMake 3.21+、C++17。核心 prerelease 提供可匿名下载的 SDK 归档：
 
-- [macOS universal](https://github.com/weapp-container/weapp-container/releases/download/runtime-v0.1.0-preview.7.1/desktop-sdk-0.1.0-preview.7.1-macos-universal.tar.gz)，macOS 12+，arm64/x86_64，SHA-256 `51523e43c6d7298fbd6798e7de5a55b51428e0eaaa1818f70586b3d49ec16f65`。
-- [Linux x86_64](https://github.com/weapp-container/weapp-container/releases/download/runtime-v0.1.0-preview.7.1/desktop-sdk-0.1.0-preview.7.1-linux-x86_64.tar.gz)，GTK 3.24+、GIO 2.66+、fontconfig、epoxy，SHA-256 `7bfcc4dbbf75334a6981f3a28c51a39607729423b443f9787db7ab46f75cc1cc`。
-- [Windows x86_64](https://github.com/weapp-container/weapp-container/releases/download/runtime-v0.1.0-preview.7.1/desktop-sdk-0.1.0-preview.7.1-windows-x86_64.tar.gz)，MSVC，SHA-256 `81a185890d93f1806f2d15c4fcb51bade2ddd96640ce90827e9adde19306126f`。
+- [macOS universal](https://github.com/weapp-container/weapp-container/releases/download/runtime-v0.1.0-preview.7.2/desktop-sdk-0.1.0-preview.7.2-macos-universal.tar.gz)，macOS 12+，arm64/x86_64，SHA-256 `51523e43c6d7298fbd6798e7de5a55b51428e0eaaa1818f70586b3d49ec16f65`。
+- [Linux x86_64](https://github.com/weapp-container/weapp-container/releases/download/runtime-v0.1.0-preview.7.2/desktop-sdk-0.1.0-preview.7.2-linux-x86_64.tar.gz)，GTK 3.24+、GIO 2.66+、fontconfig、epoxy，SHA-256 `7bfcc4dbbf75334a6981f3a28c51a39607729423b443f9787db7ab46f75cc1cc`。
+- [Windows x86_64](https://github.com/weapp-container/weapp-container/releases/download/runtime-v0.1.0-preview.7.2/desktop-sdk-0.1.0-preview.7.2-windows-x86_64.tar.gz)，MSVC，SHA-256 `81a185890d93f1806f2d15c4fcb51bade2ddd96640ce90827e9adde19306126f`。
 
 下载后按上列 SHA-256 校验，再解压至 SDK 安装目录。归档包含可迁移 CMake 配置、头文件、运行库和许可。消费工程无需 Rust 或兄弟源码仓库。
 
@@ -20,7 +20,7 @@
 
 在现有 macOS、Windows 或 Linux 应用中运行小程序格式的页面包。SDK 提供 C/C++ 的会话、原生视图、消息和生命周期接口，由宿主管理窗口及主事件循环。
 
-已复核源码示例版本：`0.1.0-preview.7.1`，C ABI：`1`。本仓库以 Apache-2.0 开源宿主封装、构建工具和消费示例；新构建的运行库采用 Apache-2.0，使用时需要保留其 `RUNTIME-LICENSE` 和第三方声明。
+已复核源码示例版本：`0.1.0-preview.7.2`，C ABI：`1`。本仓库以 Apache-2.0 开源宿主封装、构建工具和消费示例；新构建的运行库采用 Apache-2.0，使用时需要保留其 `RUNTIME-LICENSE` 和第三方声明。
 
 <a id="start-from-source-code"></a>
 ## 维护者源码构建
@@ -179,7 +179,7 @@ npm test
 
 历史安装命令（不作为首次接入默认路径）：
 
-准备脚本按 [当前公开锁](runtime-artifacts.0.1.0-preview.7.1.lock.json) 校验 preview.7.0、ABI、大小和 SHA-256，包含 macOS、Linux 和 Windows 的运行库与 SDK。旧 `runtime-artifacts.lock.json` 仅作历史兼容保留；不将它用于当前源码构建。公开归档的头文件版本宏限制见下方勘误。
+准备脚本按 [当前公开锁](runtime-artifacts.0.1.0-preview.7.2.lock.json) 校验 preview.7.0、ABI、大小和 SHA-256，包含 macOS、Linux 和 Windows 的运行库与 SDK。旧 `runtime-artifacts.lock.json` 仅作历史兼容保留；不将它用于当前源码构建。公开归档的头文件版本宏限制见下方勘误。
 
 获得运行库下载授权后，通过密钥管理器或 CI secret 注入 `WEAPP_CONTAINER_RUNTIME_TOKEN`，再执行：
 
@@ -211,6 +211,6 @@ node tools/prepare-runtime.mjs \
 <a id="published-preview-erratum"></a>
 ## 已发布预览版勘误
 
-不可变的 `0.1.0-preview.7.1` 归档中，C 头文件宏 `WEAPP_DESKTOP_VERSION` 仍为 `0.1.0-preview.6.0`。归档元数据和链接的运行库为 `0.1.0-preview.7.1`，ABI 1。当前源码已修正并检查版本协调；已有归档、标签和哈希保持原样，分发修正头文件须使用新版本。macOS、Linux 和 Windows 的公开归档消费者已通过。
+不可变的 `0.1.0-preview.7.2` 归档中，C 头文件宏 `WEAPP_DESKTOP_VERSION` 仍为 `0.1.0-preview.6.0`。归档元数据和链接的运行库为 `0.1.0-preview.7.2`，ABI 1。当前源码已修正并检查版本协调；已有归档、标签和哈希保持原样，分发修正头文件须使用新版本。macOS、Linux 和 Windows 的公开归档消费者已通过。
 
-源码候选版 `0.1.0-preview.7.1` 用于核心运行库草稿自动化。公开下载及不可变锁仍指向 `0.1.0-preview.7.1`；本次源码更新不代表新 SDK 包已发布。
+源码候选版 `0.1.0-preview.7.2` 用于核心运行库草稿自动化。公开下载及不可变锁仍指向 `0.1.0-preview.7.2`；本次源码更新不代表新 SDK 包已发布。
