@@ -6,7 +6,7 @@
 <a id="public-distribution-candidate-preview7"></a>
 ## 公开发行候选：preview.7
 
-核心 prerelease `runtime-v0.1.0-preview.7.2` 已包含可匿名下载的 macOS、Linux 和 Windows Desktop SDK tarball。其 SHA-256 分别为 `51523e43c6d7298fbd6798e7de5a55b51428e0eaaa1818f70586b3d49ec16f65`、`7bfcc4dbbf75334a6981f3a28c51a39607729423b443f9787db7ab46f75cc1cc` 和 `81a185890d93f1806f2d15c4fcb51bade2ddd96640ce90827e9adde19306126f`。独立 Desktop GitHub release 与 CocoaPods Trunk `.7.1` 入口仍未发布。当前仍是预览版，没有稳定版。状态见[SDK 发行状态](https://github.com/weapp-container/weapp-container/blob/main/docs/public-sdk-release.md)。
+核心 prerelease `runtime-v0.1.0-preview.7.2` 已包含可匿名下载的 macOS、Linux 和 Windows Desktop SDK tarball。其 SHA-256 分别为 `51523e43c6d7298fbd6798e7de5a55b51428e0eaaa1818f70586b3d49ec16f65`、`7bfcc4dbbf75334a6981f3a28c51a39607729423b443f9787db7ab46f75cc1cc` 和 `81a185890d93f1806f2d15c4fcb51bade2ddd96640ce90827e9adde19306126f`。独立 Desktop GitHub release 与 CocoaPods Trunk `.7.2` 入口仍未发布。当前仍是预览版，没有稳定版。状态见[SDK 发行状态](https://github.com/weapp-container/weapp-container/blob/main/docs/public-sdk-release.md)。
 
 版本 `0.1.0-preview.7.2`；CMake 3.21+、C++17。核心 prerelease 提供可匿名下载的 SDK 归档：
 

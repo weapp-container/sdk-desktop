@@ -6,7 +6,7 @@
 <a id="公开发行候选preview7"></a>
 ## Public distribution candidate: preview.7
 
-The core prerelease `runtime-v0.1.0-preview.7.2` contains anonymously downloadable macOS, Linux and Windows Desktop SDK tarballs. Their SHA-256 values are `51523e43c6d7298fbd6798e7de5a55b51428e0eaaa1818f70586b3d49ec16f65`, `7bfcc4dbbf75334a6981f3a28c51a39607729423b443f9787db7ab46f75cc1cc` and `81a185890d93f1806f2d15c4fcb51bade2ddd96640ce90827e9adde19306126f`, respectively. The standalone Desktop GitHub release and CocoaPods Trunk `.7.1` entry remain unpublished. This remains a prerelease, with no stable version available. See the [SDK release status](https://github.com/weapp-container/weapp-container/blob/main/docs/public-sdk-release.en.md).
+The core prerelease `runtime-v0.1.0-preview.7.2` contains anonymously downloadable macOS, Linux and Windows Desktop SDK tarballs. Their SHA-256 values are `51523e43c6d7298fbd6798e7de5a55b51428e0eaaa1818f70586b3d49ec16f65`, `7bfcc4dbbf75334a6981f3a28c51a39607729423b443f9787db7ab46f75cc1cc` and `81a185890d93f1806f2d15c4fcb51bade2ddd96640ce90827e9adde19306126f`, respectively. The standalone Desktop GitHub release and CocoaPods Trunk `.7.2` entry remain unpublished. This remains a prerelease, with no stable version available. See the [SDK release status](https://github.com/weapp-container/weapp-container/blob/main/docs/public-sdk-release.en.md).
 
 Version `0.1.0-preview.7.2` requires CMake 3.21+ and C++17. The core prerelease provides these anonymously downloadable SDK archives:
 
