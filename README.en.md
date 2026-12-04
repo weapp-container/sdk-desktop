@@ -6,13 +6,13 @@
 <a id="公开发行候选preview7"></a>
 ## Public distribution candidate: preview.7
 
-The core prerelease `runtime-v0.1.0-preview.7.1` contains anonymously downloadable macOS, Linux and Windows Desktop SDK tarballs. Their SHA-256 values are `51523e43c6d7298fbd6798e7de5a55b51428e0eaaa1818f70586b3d49ec16f65`, `7bfcc4dbbf75334a6981f3a28c51a39607729423b443f9787db7ab46f75cc1cc` and `81a185890d93f1806f2d15c4fcb51bade2ddd96640ce90827e9adde19306126f`, respectively. The standalone Desktop GitHub release and CocoaPods Trunk `.7.1` entry remain unpublished. This remains a prerelease, with no stable version available. See the [SDK release status](https://github.com/weapp-container/weapp-container/blob/main/docs/public-sdk-release.en.md).
+The core prerelease `runtime-v0.1.0-preview.7.2` contains anonymously downloadable macOS, Linux and Windows Desktop SDK tarballs. Their SHA-256 values are `51523e43c6d7298fbd6798e7de5a55b51428e0eaaa1818f70586b3d49ec16f65`, `7bfcc4dbbf75334a6981f3a28c51a39607729423b443f9787db7ab46f75cc1cc` and `81a185890d93f1806f2d15c4fcb51bade2ddd96640ce90827e9adde19306126f`, respectively. The standalone Desktop GitHub release and CocoaPods Trunk `.7.1` entry remain unpublished. This remains a prerelease, with no stable version available. See the [SDK release status](https://github.com/weapp-container/weapp-container/blob/main/docs/public-sdk-release.en.md).
 
-Version `0.1.0-preview.7.1` requires CMake 3.21+ and C++17. The core prerelease provides these anonymously downloadable SDK archives:
+Version `0.1.0-preview.7.2` requires CMake 3.21+ and C++17. The core prerelease provides these anonymously downloadable SDK archives:
 
-- [macOS universal](https://github.com/weapp-container/weapp-container/releases/download/runtime-v0.1.0-preview.7.1/desktop-sdk-0.1.0-preview.7.1-macos-universal.tar.gz), macOS 12+, arm64/x86_64, SHA-256 `51523e43c6d7298fbd6798e7de5a55b51428e0eaaa1818f70586b3d49ec16f65`.
-- [Linux x86_64](https://github.com/weapp-container/weapp-container/releases/download/runtime-v0.1.0-preview.7.1/desktop-sdk-0.1.0-preview.7.1-linux-x86_64.tar.gz), GTK 3.24+, GIO 2.66+, fontconfig and epoxy, SHA-256 `7bfcc4dbbf75334a6981f3a28c51a39607729423b443f9787db7ab46f75cc1cc`.
-- [Windows x86_64](https://github.com/weapp-container/weapp-container/releases/download/runtime-v0.1.0-preview.7.1/desktop-sdk-0.1.0-preview.7.1-windows-x86_64.tar.gz), MSVC, SHA-256 `81a185890d93f1806f2d15c4fcb51bade2ddd96640ce90827e9adde19306126f`.
+- [macOS universal](https://github.com/weapp-container/weapp-container/releases/download/runtime-v0.1.0-preview.7.2/desktop-sdk-0.1.0-preview.7.2-macos-universal.tar.gz), macOS 12+, arm64/x86_64, SHA-256 `51523e43c6d7298fbd6798e7de5a55b51428e0eaaa1818f70586b3d49ec16f65`.
+- [Linux x86_64](https://github.com/weapp-container/weapp-container/releases/download/runtime-v0.1.0-preview.7.2/desktop-sdk-0.1.0-preview.7.2-linux-x86_64.tar.gz), GTK 3.24+, GIO 2.66+, fontconfig and epoxy, SHA-256 `7bfcc4dbbf75334a6981f3a28c51a39607729423b443f9787db7ab46f75cc1cc`.
+- [Windows x86_64](https://github.com/weapp-container/weapp-container/releases/download/runtime-v0.1.0-preview.7.2/desktop-sdk-0.1.0-preview.7.2-windows-x86_64.tar.gz), MSVC, SHA-256 `81a185890d93f1806f2d15c4fcb51bade2ddd96640ce90827e9adde19306126f`.
 
 Verify the selected archive against its SHA-256 before extracting it to your SDK installation directory. Archives include relocatable CMake configuration, headers, runtime libraries and licenses. Consumers need no Rust or sibling source checkout.
 
@@ -20,7 +20,7 @@ Verify the selected archive against its SHA-256 before extracting it to your SDK
 
 Run mini-program page packages in existing macOS, Windows, or Linux applications. The SDK provides C/C++ session, native view, message, and lifecycle interfaces, with the host managing the window and main event loop.
 
-Reviewed source example version: `0.1.0-preview.7.1`, C ABI: `1`. This repository uses Apache-2.0 for the host wrapper, build tools, and consumption examples; the newly built runtime library is licensed under Apache-2.0 and requires retention of its `RUNTIME-LICENSE` and third-party attribution statements.
+Reviewed source example version: `0.1.0-preview.7.2`, C ABI: `1`. This repository uses Apache-2.0 for the host wrapper, build tools, and consumption examples; the newly built runtime library is licensed under Apache-2.0 and requires retention of its `RUNTIME-LICENSE` and third-party attribution statements.
 
 <a id="从当前源码开始"></a>
 ## Maintainer source builds
@@ -179,7 +179,7 @@ The core runtime and SDK own source code use Apache-2.0. You can build the curre
 
 Historical installation commands (not used as the default path for first access):
 
-The preparation script verifies preview.7.0, ABI, size and SHA-256 against the [current public lock](runtime-artifacts.0.1.0-preview.7.1.lock.json), which includes macOS, Linux and Windows runtimes and SDKs. The old `runtime-artifacts.lock.json` remains for historical compatibility; do not use it to build current source. See the published-preview erratum below for the header version macro limitation.
+The preparation script verifies preview.7.0, ABI, size and SHA-256 against the [current public lock](runtime-artifacts.0.1.0-preview.7.2.lock.json), which includes macOS, Linux and Windows runtimes and SDKs. The old `runtime-artifacts.lock.json` remains for historical compatibility; do not use it to build current source. See the published-preview erratum below for the header version macro limitation.
 
 After obtaining the authorization to download the runtime library, inject `WEAPP_CONTAINER_RUNTIME_TOKEN` through the key manager or CI secret, and then execute:
 
@@ -211,6 +211,6 @@ The target options are `macos-universal`, `macos-arm64`, `macos-x64`, `windows-x
 <a id="published-preview-erratum"></a>
 ## Published preview erratum
 
-The immutable `0.1.0-preview.7.1` archives contain a stale `WEAPP_DESKTOP_VERSION` C header macro (`0.1.0-preview.6.0`). Archive metadata and the linked runtime are `0.1.0-preview.7.1`, ABI 1. Current source corrects the macro and checks version coordination. Existing archives, tags and hashes are retained; distributing the corrected header requires a new version. Public archive consumers passed on macOS, Linux and Windows.
+The immutable `0.1.0-preview.7.2` archives contain a stale `WEAPP_DESKTOP_VERSION` C header macro (`0.1.0-preview.6.0`). Archive metadata and the linked runtime are `0.1.0-preview.7.2`, ABI 1. Current source corrects the macro and checks version coordination. Existing archives, tags and hashes are retained; distributing the corrected header requires a new version. Public archive consumers passed on macOS, Linux and Windows.
 
-Source candidate `0.1.0-preview.7.1` is prepared for core runtime draft automation. Public downloads and immutable locks still refer to `0.1.0-preview.7.1`; this source update does not publish a new SDK package.
+Source candidate `0.1.0-preview.7.2` is prepared for core runtime draft automation. Public downloads and immutable locks still refer to `0.1.0-preview.7.2`; this source update does not publish a new SDK package.

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "sdkVersion": "0.1.0-preview.7.1",
-  "sourceFilesSha256": "86c0d954c58953f28171f33ed704b67e2f369649afae1f079805442fa35206bf",
-  "review": "Record stable and preview publication channel behavior in the release tooling",
+  "sdkVersion": "0.1.0-preview.7.2",
+  "sourceFilesSha256": "e4348505a165ea809ef3e55923dcd765b069996b244146e631cea93ca6995585",
+  "review": "Align reviewed SDK source and public runtime lock with core preview.7.2.",
   "scope": "Current reviewed SDK wrapper source bytes only; this inventory is not build, artifact, device or parity acceptance evidence.",
   "historicalOrigin": {
     "path": "ORIGIN.json",
@@ -131,26 +131,26 @@
     },
     {
       "path": "PUBLIC-RELEASE.en.md",
-      "sha256": "cf8933bb377f21074c07939feba0daca1605a9a3daada17c563a663854c1f79b",
+      "sha256": "d51237e41b58faa6c186e169632590578a539fe59b8c84ea657dc7bdb94b1fa9",
       "size": 3919,
       "mode": "100644"
     },
     {
       "path": "PUBLIC-RELEASE.md",
-      "sha256": "7db7549344af61f2bd44ae4fcf9876c8bab189949d2e4552709b845e0d20fa3f",
+      "sha256": "b89e47da4b332355733d98ca05bf2274e844eea8a1c7f3208129d7fc39412018",
       "size": 3570,
       "mode": "100644"
     },
     {
       "path": "README.en.md",
-      "sha256": "67764af984c079b084c30f1fbdca3987ca2449d8e769b30b4baa7ed839852fa0",
-      "size": 16347,
+      "sha256": "ec28dfb94c1254d95c233e476fbbce693630e64d9036bc000c50f2abcead5ad2",
+      "size": 14978,
       "mode": "100644"
     },
     {
       "path": "README.md",
-      "sha256": "fd15b193d6c52d6ee529686f579113cac09f188a5d4f88a183158ae6bdfca1d2",
-      "size": 14159,
+      "sha256": "a03f96253cab8f5278c34a1147a3b6a559899fe27bd38df1bcdc9b8217343053",
+      "size": 13041,
       "mode": "100644"
     },
     {
@@ -275,13 +275,13 @@
     },
     {
       "path": "documentation.json",
-      "sha256": "49c0f9eacda8da2fe689cd678cb26f42436346d2aeb03b44670cdf92beab08ad",
-      "size": 4691,
+      "sha256": "e4d3c5c60afec63e54b5df84bff21bd66d6ea4e863dfe0ca9e1700c398a12c0f",
+      "size": 4741,
       "mode": "100644"
     },
     {
       "path": "include/weapp/desktop.h",
-      "sha256": "bd2a2d7b7a853a99b8885a6a1e97e94387bbf86b23c2fbd1ec3dc4196c203a27",
+      "sha256": "699f56714bf274d30c2c589a885e49db1b539da9898f4f53120aa173d38800c7",
       "size": 10951,
       "mode": "100644"
     },
@@ -317,7 +317,7 @@
     },
     {
       "path": "package.json",
-      "sha256": "d1383a15db242559a6594e2d614bc7818be7030727872feed132856a2fc73ddf",
+      "sha256": "1c09f7583e8b519f6726e0a98a368a1ee41b236237d629e42a3f055832aac627",
       "size": 659,
       "mode": "100644"
     },
@@ -665,7 +665,7 @@
     },
     {
       "path": "test/public-release.test.mjs",
-      "sha256": "0c460a18dee5121e0c0cea939069e3f9ab951da39472599c9757769370644cb2",
+      "sha256": "878b794436e1846a3994ecbfceb2964ce9af71a559279671d38b30bc401d0d2c",
       "size": 6622,
       "mode": "100644"
     },
@@ -797,7 +797,7 @@
     },
     {
       "path": "tools/native-input.mjs",
-      "sha256": "744de3cfc58069ced48ca6e593a28ec944272168626876c489b8c934d867835a",
+      "sha256": "076adcfd8e5aef7149b3063b5eb6a96e291766c8e8d14076c06cb1fca91ea9de",
       "size": 12493,
       "mode": "100644"
     },
@@ -821,7 +821,7 @@
     },
     {
       "path": "tools/runtime-artifacts.mjs",
-      "sha256": "78855428f39a8ccac151f5c6e7ff1f89791ce39ebf3b242546167b7ee10e37df",
+      "sha256": "1c9d4c423648a6a7530648071dca0f4c2061f4753ba5c5894bee1ae55c9d8b44",
       "size": 21000,
       "mode": "100644"
     },
